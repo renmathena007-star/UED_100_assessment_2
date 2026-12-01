@@ -1,34 +1,4 @@
 <!DOCTYPE html>
-<!--
-  Coles Online prototype - UED100 Assessment 2
-
-  HOW THE PAGE IS LAID OUT
-  I followed the basic website layout from the W3Schools tutorial called "How TO - Make a WEbsite, n.d. -k)."
-  My website is split into these sections:
-  Header
-  Navigation bar
-  Main content (left)  
-  Side content (right)
-  Footer
-  I changed the colours, pictures and content to make it look like an online Coles grocery shop. 
-
-  THE THREE FILES
-
-  I used three files to main files build my wesbite.
-  index.html-What is on the page, content that appears on the website
-  styles.css-How it looks, colours, fonts and layout design.
-  script.js- What it does, such adding products to cart.
-
-  I added my sources in the code and listed them in REFERENCES.md.
-
-
-  LINKS TO MY ASSESSMENT 1 RECOMMENDATIONS
-  - Responsive layout: I usedheader, nav, main, aside, footer and media queries, this helps navigate the different screen sizes.
-  - Clear confirmation: I added a green message box to let users know when they complete an action.
-  - Accessible:I addedlabels to input to input fields and alt text to images to make the website easier to use.
-  - Safe input: I used textContent and form checks to help prevent unsafe input.
-  - Payments security: The chcekout is a only demo. It does not collect real payment or crad details
--->
 <html lang="en-AU">
 <head>
   <title>Coles Online Prototype</title>
@@ -68,7 +38,7 @@
   <!-- ===== TWO COLUMNS: products on the left, cart on the right (W3Schools, n.d.-k, n.d.-n) ===== -->
   <div class="row">
 
-    <!-- ----- MAIN COLUMN ----- -->
+    <!-- MAIN COLUMN -->
     <div class="main">
 
       <!-- Search box. The label is joined to the box with for and id. -->
@@ -81,21 +51,21 @@
       <h2 id="deli">Deli</h2>
     <div class="cards">
       <div class="card">
-        <img src="images/ham.jpg" alt="Primo Champagne Leg Ham" width="100" height="100">
+        <img src="images/ham.png" alt="Primo Champagne Leg Ham" width="100" height="100">
         <h3>Primo Champagne Leg Ham (100g)</h3>
         <p class="price">$3.50</p>
         <button onclick="addToCart('Primo Champagne Leg Ham (100g)', 3.50)" aria-label="Add Primo Champagne Leg Ham to cart">Add to cart</button>
       </div>
 
       <div class="card">
-        <img src="images/tasty stick.jpg" alt="D'Orsogna Mild Tasty Sticks" width="100" height="100">
+        <img src="images/tasty-stick.png" alt="D'Orsogna Mild Tasty Sticks" width="100" height="100">
         <h3>D'Orsogna Mild Tasty Sticks (400g)</h3>
         <p class="price">$12.50</p>
         <button onclick="addToCart('D\'Orsogna Mild Tasty Sticks (400g)', 12.50)" aria-label="Add D'Orsogna Mild Tasty Sticks to cart">Add to cart</button>
       </div>
 
       <div class="card">
-        <img src="images/salami.jpg" alt="The Deli Salami" width="100" height="100">
+        <img src="images/salami.png" alt="The Deli Salami" width="100" height="100">
         <h3>The Deli Strasburg (150g)</h3>
         <p class="price">$4.00</p>
         <button onclick="addToCart('The Deli Strasburg (150g)', 4.00)" aria-label="Add The Deli Strasburg to cart">Add to cart</button>
@@ -106,21 +76,21 @@
     <h2 id="dairy">Dairy</h2>
     <div class="cards">
       <div class="card">
-        <img src="images/milk.jpg" alt="Carton of milk" width="100" height="100">
+        <img src="images/milk.png" alt="Carton of milk" width="100" height="100">
         <h3>Coles Dairy Full Cream Milk(1L)</h3>
         <p class="price">$1.75</p>
         <button onclick="addToCart('Coles Dairy Full Cream Milk(1L)', 1.75)" aria-label="Add Coles Dairy Full Cream Milk to cart">Add to cart</button>
       </div>
 
       <div class="card">
-        <img src="images/cheese.jpg" alt="Shreddedcheese" width="100" height="100">
+        <img src="images/cheese.png" alt="Shreddedcheese" width="100" height="100">
         <h3>Coles Cheese Shredded Tasty (700g)</h3>
         <p class="price">$10.00</p>
         <button onclick="addToCart('Coles Cheese Shredded Tasty (700g)', 10.00)" aria-label="Add Coles Cheese Shredded Tasty to cart">Add to cart</button>
       </div>
 
       <div class="card">
-        <img src="images/eggs.jpg" alt="Carton of eggs" width="100" height="100">
+        <img src="images/eggs.png" alt="Carton of eggs" width="100" height="100">
         <h3>Coles Free Range Eggs (12)</h3>
         <p class="price">$6.70</p>
         <button onclick="addToCart('Coles Free Range Eggs (12)', 6.70)" aria-label="Add Coles Free Range Eggs to cart">Add to cart</button>
@@ -131,14 +101,14 @@
     <h2 id="bakery">Bakery</h2>
     <div class="cards">
       <div class="card">
-        <img src="images/Twist.jpg" alt="Bread Twist" width="100" height="100">
+        <img src="images/twist.png" alt="Bread Twist" width="100" height="100">
         <h3>Coles Vegemite Twist 2 Pack</h3>
         <p class="price">$3.60</p>
         <button onclick="addToCart('Coles Vegemite Twist 2 Pack', 3.60)" aria-label="Add Coles Vegemite Twist 2 Pack to cart">Add to cart</button>
       </div>
 
       <div class="card">
-        <img src="images/croissant.jpg" alt="Croissant" width="100" height="100">
+        <img src="images/croissant.png" alt="Croissant" width="100" height="100">
         <h3>Coles mini croissants (160g)</h3>
         <p class="price">$5.00</p>
         <button onclick="addToCart('Coles mini croissants (160g)', 5.00)" aria-label="Add Coles mini croissants to cart">Add to cart</button>
@@ -170,7 +140,7 @@
 
     </div>
 
-    <!-- ----- SIDE COLUMN: the cart ----- -->
+    <!-- SIDE COLUMN: the cart -->
     <div class="side" id="cart">
       <h2>Your cart</h2>
       <ul id="cart-list"></ul>
@@ -192,3 +162,34 @@
   <script src="script.js"></script>
 </body>
 </html>
+<!--
+  Coles Online prototype - UED100 Assessment 2
+
+  HOW THE PAGE IS LAID OUT
+  I followed the basic website layout from the W3Schools tutorial called "How TO - Make a WEbsite, n.d. -k)."
+  My website is split into these sections:
+  Header
+  Navigation bar
+  Main content (left)  
+  Side content (right)
+  Footer
+  I changed the colours, pictures and content to make it look like an online Coles grocery shop. 
+
+  THE THREE FILES
+
+  I used three files to main files build my wesbite.
+  index.html-What is on the page, content that appears on the website
+  styles.css-How it looks, colours, fonts and layout design.
+  script.js- What it does, such adding products to cart.
+
+  I added my sources in the code and listed them in REFERENCES.md.
+
+
+  LINKS TO MY ASSESSMENT 1 RECOMMENDATIONS
+  - Responsive layout: I usedheader, nav, main, aside, footer and media queries, this helps navigate the different screen sizes.
+  - Clear confirmation: I added a green message box to let users know when they complete an action.
+  - Accessible:I addedlabels to input to input fields and alt text to images to make the website easier to use.
+  - Safe input: I used textContent and form checks to help prevent unsafe input.
+  - Payments security: The chcekout is a only demo. It does not collect real payment or crad details
+-->
+ 

@@ -313,3 +313,16 @@ label {
     text-align: left;
   }
 }
+/* Tablet: screens between 701px and 1024px */
+@media screen and (min-width: 701px) and (max-width: 1024px) {
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    width: auto;
+    margin: 0;
+  }
+}
